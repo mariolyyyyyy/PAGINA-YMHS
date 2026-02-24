@@ -1,0 +1,70 @@
+*{
+    margin: 5px;
+}
+body{
+    background-color: yellow;
+}
+.padre{
+    background-color: greenyellow;
+    padding: 15px;
+    margin: 5px;
+}
+.titulo{
+    background-color: orange;
+}
+.menu{
+    background-color: aquamarine;
+}
+.contenido{
+    background-color: blanchedalmond;
+    width: auto;
+    height: 350px;
+}
+.pie{
+    background-color: cadetblue;
+}
+.caja1{
+    background-color: red;
+    width: 700px;
+    height: 300px;
+    position: fixed;
+    right:500px;
+    left: 250px;
+
+}
+.caja2{
+    background-color: yellow;
+    width: 600px;
+    height: 230px;
+    position: fixed;
+    right:400px;
+    left: 300px;
+    top: 150px;
+}
+.caja3{
+    background-color: green;
+    width: 500px;
+    height: 190px;
+    position:fixed;
+    top:170px;
+    right: 400px;
+    left:340px;
+}
+.caja4{
+    background-color: darkorchid;
+    width: 180px;
+    height: 130px;
+    position: fixed;
+    top:200px;
+    right:400px;
+    left: 380px;
+}
+.caja5{
+    background-color: darkorchid;
+    width: 180px;
+    height: 130px;
+    position: fixed;
+    top:200px;
+    right:400px;
+    left: 600px
+}
